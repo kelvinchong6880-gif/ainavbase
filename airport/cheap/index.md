@@ -47,11 +47,13 @@ const wuyouData = {
   lines: ['IEPL 专线', 'IPLC 专线', 'BGP 中继'],
   support: ['24/7 在线客服', 'TG 群组', '工单系统'],
   plans: [
-    { name: '舒心链接', price: '¥19.00', traffic: '100GB / 月', devices: '不限' },
-    { name: '省心链接', price: '¥33.00', traffic: '200GB / 月', devices: '不限' },
-    { name: '随心链接', price: '¥77.00', traffic: '500GB / 月', devices: '不限' },
+    { name: 'MINI·年付链接', price: '¥79.00/年', traffic: '50GB / 月', devices: '不限' },
+    { name: '舒心链接', price: '¥25.00', traffic: '160GB / 月', devices: '不限' },
+    { name: '省心链接', price: '¥45.00', traffic: '350GB / 月', devices: '不限' },
+    { name: '随心链接', price: '¥77.00', traffic: '600GB / 月', devices: '不限' },
     { name: '忘忧链接', price: '¥117.00', traffic: '1000GB / 月', devices: '不限' },
-    { name: '不限时流量包', price: '¥108.00/次', traffic: '100GB / 不限时', devices: '不限' }
+    { name: '顶级专线·钻石无忧链接', price: '¥79.00', traffic: '150GB / 月', devices: '不限' },
+    { name: '100G永久不限时', price: '¥98.00/次', traffic: '100GB / 不限时', devices: '不限' }
   ],
   coupon: 's1kH64A8',
   registerLink: 'https://wep01.worryfreeaff.com/#/?code=s1kH64A8'
