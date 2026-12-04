@@ -66,9 +66,7 @@ export default defineConfig({
     search: {
       provider: 'local'
     },
-    socialLinks: [
-      { icon: 'github', link: 'https://github.com/kelvinchong6880-gif/ainavbase' }
-    ],
+    socialLinks: [],
     
     nav: [
       { text: '机场推荐', link: '/airport/recommend/sogo' },
